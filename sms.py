@@ -224,7 +224,7 @@ ALL_ENDPOINTS = [
 
 
 def main():
-    phone = '13651254576'
+    phone = '15893905227'
     if not phone.isdigit() or len(phone) != 11:
         print('手机号格式错误')
         return
